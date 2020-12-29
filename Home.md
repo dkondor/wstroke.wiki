@@ -1,10 +1,12 @@
 ## Overview
 
-Wstroke is a plugin that recognizes mouse gestures or strokes (shapes drawn by the mouse while holding one of the buttons down) and maps them to various actions under [Wayfire](https://github.com/WayfireWM/wayfire). It is heavily based on [Easystroke](https://github.com/thjaeger/easystroke), a standalone app providing such functionality under X11 (a large part of the codebase is directly taken and adapted from Easystroke, so it should be easy to migrate).
+Wstroke is a plugin that recognizes mouse gestures or strokes (shapes drawn by the mouse while holding one of the buttons down) and maps them to various actions under [Wayfire](https://github.com/WayfireWM/wayfire). It is heavily based on [Easystroke](https://github.com/thjaeger/easystroke), a standalone app providing such functionality under X11 (a large part of the codebase is directly taken and adapted from Easystroke).
 
 ## Getting started
 
-If installed correctly, wstroke will show up as "Mouse gestures" in the "Accessibility" section of `wcm`. After enabling it, you should be able to draw gestures on the screen by holding down the right mouse button and dragging. If the right mouse button is not convenient, you can change this in the settings panel there (see below for more explanation of settings).
+![](https://github.com/dkondor/wstroke/blob/master/example/wcm_icon.png)
+
+If installed correctly, wstroke will show up as "Mouse gestures" in the "Accessibility" section of [WCM](https://github.com/WayfireWM/wcm). After enabling it, you should be able to draw gestures on the screen by holding down the right mouse button and dragging. If the right mouse button is not convenient, you can change this in the settings panel there (see [Basic settings](https://github.com/dkondor/wstroke/wiki/Basic-settings) for details).
 
 The next step is to actually add and edit some gestures. This is done by the standalone program `wstroke-config` (it should show up in the "Accessibility" / "Universal access" section of the system menu). A set of example gestures is provided under [example/actions-wstroke](https://github.com/dkondor/wstroke/tree/master/example) -- it is possible to copy this file under ~/.config/wstroke to start with a reasonable set of gestures already available.
 
