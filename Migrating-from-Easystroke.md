@@ -1,6 +1,6 @@
 ## Importing gestures and actions
 
-If no actions file exists under `~/.config/wstroke`, then `wstroke-config` will attempt to read any actions file from `~/.easystroke`. So if you have Easystroke installed, gestured will be automatically imported on the first run and then saved under `~/.config/wstroke`. Note that `wstroke-config` will never attempt to write under `~/.easystroke`, so it is safe to have both Easystroke and wstroke installed.
+If no actions file exists under `~/.config/wstroke`, then `wstroke-config` will attempt to read any actions file from `~/.easystroke`. So if you have Easystroke installed, gestures will be automatically imported on the first run and then saved under `~/.config/wstroke`. Note that `wstroke-config` will never attempt to write under `~/.easystroke`, so it is safe to have both Easystroke and wstroke installed.
 
 Note that configuration options (stored under `~/.easystroke/preferences`) are not imported, since configuration is quite different and is managed by WCM. Also, not all action types are supported; these will be converted to a default action.
 
