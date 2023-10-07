@@ -8,7 +8,7 @@ Wstroke is a plugin that recognizes mouse gestures or strokes (shapes drawn by t
 
 If installed correctly, wstroke will show up as "Mouse gestures" in the "Accessibility" section of [WCM](https://github.com/WayfireWM/wcm). After enabling it, you should be able to draw gestures on the screen by holding down the right mouse button and dragging. If the right mouse button is not convenient, you can change this in the settings panel there (see [Basic settings](https://github.com/dkondor/wstroke/wiki/Basic-settings) for details).
 
-The next step is to actually add and edit some gestures. This is done by the standalone program `wstroke-config` (it should show up in the "Accessibility" / "Universal access" section of the system menu). A set of example gestures is provided under [example/actions-wstroke](https://github.com/dkondor/wstroke/tree/master/example) -- it is possible to copy this file under ~/.config/wstroke to start with a reasonable set of gestures already available.
+The next step is to actually add and edit some gestures. This is done by the standalone program `wstroke-config` (it should show up in the "Accessibility" / "Universal access" section of the system menu). A set of example gestures is provided under [example/actions-wstroke](https://github.com/dkondor/wstroke/tree/master/example). On its first run, `wstroke-config` will try to import gestures from an existing Easystroke installation, or alternatively, will use the example gestures as a default configuration.
 
 Running `wstroke-config` will present a list of currently configured gestures. E.g. in the example configuration, the first few gestures allow some basic actions on the active view:
 
