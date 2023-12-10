@@ -14,7 +14,7 @@ Double clicking on the gesture image or clicking on the "Record stroke" button b
 
 ### Action types
 
- - Command: a program name can be given in the Details field; the gesture triggers this program to be run
+ - Command: a program name can be given in the Details field or selected from the list of installed applications; the gesture triggers this program to be run
  - Key: a keypress (or combination) is emulated. Key combinations can be recorded by clicking in the Details column.
  - Ignore: Pressing and holding a modifier key (Ctrl, Alt, Shift or Super / Win) is emulated until the next mouse click. Note that this currently only works with mouse clicks and not with other keyboard keys (any idea to fix this is welcome). To record the modifier, press it together with _any_ regular key.
  - Button: a mouse button click is emulated (possibly together with a modifier key).
