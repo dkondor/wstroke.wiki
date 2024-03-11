@@ -4,7 +4,7 @@ Wstroke is a plugin that recognizes mouse gestures or strokes (shapes drawn by t
 
 ## Getting started
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_icon.png)
+[[wcm_icon.png]]
 
 If installed correctly, wstroke will show up as "Mouse gestures" in the "Accessibility" section of [WCM](https://github.com/WayfireWM/wcm). After enabling it, you should be able to draw gestures on the screen by holding down the right mouse button and dragging. If the right mouse button is not convenient, you can change this in the settings panel there (see [Basic settings](https://github.com/dkondor/wstroke/wiki/Basic-settings) for details).
 
