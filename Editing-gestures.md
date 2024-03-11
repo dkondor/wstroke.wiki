@@ -1,6 +1,6 @@
 The standalone program `wstroke-config` can be used to edit gestures and corresponding actions. The interface should be familiar to users of [Easystroke](https://github.com/thjaeger/easystroke).
 
-![ ](https://github.com/dkondor/wstroke/blob/master/example/config.png)
+[[config.png]]
 
 Each row corresponds to a configured gesture, along with the necessary information about it:
  - Stroke: this is the gesture shape; this can be edited by double clicking on the image or by clicking on the "Record stroke" button (see below for more details)
@@ -27,7 +27,7 @@ Double clicking on the gesture image or clicking on the "Record stroke" button b
 
 It is possible to customize gestures and actions based on the target app (i.e. the app under the pointer or the currently active app, based on the settings). These can be accessed by the "Application" selection on the top of the configuration window. Beyond settings for any specific app, apps can be grouped together to use the same settings. Groups and apps are organized in a tree, where lower levels inherit gestures and actions from upper levels, but can also override some of them. The root of the tree is a group called "Default" that contains gestures shared by all apps. Actions that are overridden for a specific app are shown in bold in the list. E.g. in the example configuration, the gestures for changing tabs are overridden for "gedit", since it uses a different key combination than usual.
 
-![ ](https://github.com/dkondor/wstroke/blob/master/example/config_apps.png)
+[[config_apps.png]]
 
 The "Add Application" button on the right hand side creates a new app item that inherits its settings from the currently selected group. Clicking it brings up a popup and the target app can be selected by clicking on its window (or alternatively, press "Cancel" to enter its ID manually). The "Add Group" button creates a new group. If this is used while an app is selected, it will create the group as the _parent_ of the currently selected app, sharing all of its overrides. This can be useful if overrides for one app need to be applied to more.
 

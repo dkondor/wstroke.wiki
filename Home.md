@@ -12,7 +12,7 @@ The next step is to actually add and edit some gestures. This is done by the sta
 
 Running `wstroke-config` will present a list of currently configured gestures. E.g. in the example configuration, the first few gestures allow some basic actions on the active view:
 
-![](https://github.com/dkondor/wstroke/blob/master/example/example_gestures.png)
+[[example_gestures.png]]
 
 In this case, drawing a straight downward line is interpreted as a request to move the active view; moving down and then left closes the active view. Note: the color gradient indicates the direction of the gesture; it starts from the blue end and finishes at the green end.
 

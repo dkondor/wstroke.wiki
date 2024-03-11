@@ -2,11 +2,11 @@
 
 Basic aspects of wstroke's behavior can be configures with WCM, on the page "Mouse gestures".
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_icon.png)
+[[wcm_icon.png]]
 
 ### General settings
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_settings.png)
+[[wcm_settings.png]]
 
 General settings that control the behavior of the plugin include the following:
 
@@ -18,7 +18,7 @@ General settings that control the behavior of the plugin include the following:
 
 ### Action settings
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_actions.png)
+[[wcm_actions.png]]
 
 The second tab contains settings relevant for specific actions:
 
@@ -31,9 +31,9 @@ The second tab contains settings relevant for specific actions:
 
 By default, Wayfire will always focus the view under the pointer when a mouse button is clicked, regardless if the click is interpreted by a plugin. This behavior can interfere with wstroke managing the focus of the view targeted by the gestures. It is recommended to change this setting, so that mouse clicks with the gesture button are not interpreted by Wayfire's core focus mechanism. This can be achieved in the "Core" section of WCM:
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_core_icon.png)
+[[wcm_core_icon.png]]
 
-![](https://github.com/dkondor/wstroke/blob/master/example/wcm_core_settings.png)
+[[wcm_core_settings.png]]
 
 The setting "Mouse button to focus views" needs to be changed to NOT include the button used for mouse gestures. In the above example, I use the right button for gestures, so I removed it from this setting, leaving only `BTN_LEFT|BTN_MIDDLE`. This is best done by editing the setting directly with the edit button circled in the above screenshot. Note that the default setting includes all mouse buttons (`BTN_LEFT|BTN_MIDDLE|BTN_RIGHT`).
 
