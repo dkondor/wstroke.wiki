@@ -8,7 +8,7 @@ The following table lists the correspondence between wstroke, Wayfire and wlroot
 | --------------- | --------------- | --------------- |
 | 2.2.1           | 0.8.0 - 0.9.0   | 0.16 - 0.18     |
 | 2.4.0           | 0.10.0          | 0.19            |
-| 2.4.1           | unreleased      | 0.20            |
+| 2.5.0           | unreleased      | 0.20            |
 
 Each release has a corresponding git tag, in the format of `vx.y.z`, so you can use `git checkout` to use it.
 
@@ -23,8 +23,8 @@ Development versions of Wayfire are supported to some extend according to the fo
  - For older versions in the 0.10.0 series (between commits [fe33cfa](https://github.com/WayfireWM/wayfire/commit/fe33cfa5b03f11cb9749694929cc33583464bda0) and [544427d](https://github.com/WayfireWM/wayfire/commit/544427d617c9f643af2e2f3dbcbff5513c7d55f1), use releases of the 2.3 series, the latest available one is [2.3.0](https://github.com/dkondor/wstroke/tree/v2.3.0) (run `git checkout v2.3.0` before building). This requires wlroots version 0.18.
  - For slightly old versions of Wayfire in the 0.10.0 series (between commits [544427d](https://github.com/WayfireWM/wayfire/commit/544427d617c9f643af2e2f3dbcbff5513c7d55f1) and [e7ae118](https://github.com/WayfireWM/wayfire/commit/e7ae118b2c21c15370f974e0c8faec37b56ec8ef)), use [this state](https://github.com/dkondor/wstroke/commit/453da331c1e12be7af493128404f994bf8ab1439) (use `git checkout 453da33` before building).
  - For recent versions of Wayfire (0.10.0 release, development version after commit [e7ae118](https://github.com/WayfireWM/wayfire/commit/e7ae118b2c21c15370f974e0c8faec37b56ec8ef) and before [0df0552](https://github.com/WayfireWM/wayfire/commit/0df0552391eaffb064c3fb23c43514e6f2081ea5)), use version [2.4.0](https://github.com/dkondor/wstroke/tree/v2.4.0) (run `git checkout v2.4.0` before building). This requires wlroots version 0.19.
- - For more recent development versions of Wayfire, after commit [0df0552](https://github.com/WayfireWM/wayfire/commit/0df0552391eaffb064c3fb23c43514e6f2081ea5) and before [d4835f2](https://github.com/WayfireWM/wayfire/commit/d4835f263b44ec67b2b05d4fe451a33e78176a4b), use the master branch
- - Support for the latest development version of Wayfire will be added soon
+ - For more recent development versions of Wayfire, after commit [0df0552](https://github.com/WayfireWM/wayfire/commit/0df0552391eaffb064c3fb23c43514e6f2081ea5) and before [d4835f2](https://github.com/WayfireWM/wayfire/commit/d4835f263b44ec67b2b05d4fe451a33e78176a4b), use commit [f684044](https://github.com/dkondor/wstroke/commit/f684044e1a617bc1b076ca5afd581807ed506d56) (run `git checkout f684044` before building)
+ - For the latest development version of Wayfire, after commit [d4835f2](https://github.com/WayfireWM/wayfire/commit/d4835f263b44ec67b2b05d4fe451a33e78176a4b), use the master branch
 
 
 
